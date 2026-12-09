@@ -43,6 +43,34 @@ clean_df.loc[(clean_df["age"] < 18) | (clean_df['age'] > 100), "age"] = np.nan
 # Handle missing values (Imputation)
 
 # Handle missing values (Imputation)
+clean_df['age'] = clean_df['age'].fillna(clean_df['age'].median())
+clean_df['total_spend'] = clean_df['total_spend'].fillna(clean_df['total_spend'].median())
+clean_df['category'] = clean_df['category'].fillna('Unknown')
+clean_df['gender'] = clean_df['gender'].fillna('Not Specified')
+
+clean_df["signup_date"] = pd.to_datetime(clean_df['signup_date'], errors="coerce")
+
+clean_df = clean_df.dropna(subset=['customer_id', 'signup_date'])
+
+# Enforce proper datatype
+clean_df['age'] = clean_df['age'].astype(int)
+clean_df['num_purchases'] = clean_df['num_purchases'].astype(int)
+clean_df['churned'] = clean_df['churned'].astype(int)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
