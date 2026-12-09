@@ -1,0 +1,53 @@
+customer_id,age,gender,city,signup_date,category,num_purchases,total_spend,churned
+CUST_1001,55.0,Male, islamabad ,2025-01-01,Electronics,2,11262.43,0
+CUST_1002,34.0,Female,Karachi,2025-01-06,Sports,21,4643.07,1
+CUST_1003,130.0,Male,Karachi,2025-01-11,Books,12,40426.1,1
+CUST_1004,62.0,Male,Islamabad,2025-01-16,Books,6,,1
+CUST_1005,41.0,Female,Karachi,2025-01-21,Books,23,28673.01,0
+CUST_1006,55.0,Male,Faisalabad,2025-01-26,Books,4,15586.83,0
+CUST_1007,-5.0,nan,KARACHI,2025-01-31,Books,23,16039.83,1
+CUST_1008,29.0,Male, islamabad ,2025-02-05,Home & Kitchen,11,32805.03,0
+CUST_1009,55.0,Female,Karachi,2025/02/15,Clothing,24,40421.41,1
+CUST_1010,130.0,Male,Islamabad,2025-02-15,Books,17,39975.35,1
+CUST_1011,130.0,Female,Faisalabad,2025-02-20,Electronics,6,35204.46,1
+CUST_1012,62.0,Female,Lahore,2025-02-25,Electronics,24,29070.41,0
+CUST_1013,41.0,Male,KARACHI,2025-03-02,Electronics,5,4244.23,0
+CUST_1014,34.0,nan,KARACHI,2025-03-07,Electronics,20,7692.48,1
+CUST_1015,62.0,Female, islamabad ,2025-03-12,Home & Kitchen,2,,0
+CUST_1016,62.0,nan,KARACHI,2025-03-17,Electronics,6,27486.09,0
+CUST_1017,29.0,Female,Karachi,2025-03-22,Books,22,909.27,0
+CUST_1018,48.0,Female,Islamabad,2025-03-27,Sports,11,5015.48,1
+CUST_1019,41.0,nan,KARACHI,2025-04-01,Electronics,16,30025.83,0
+CUST_1020,25.0,Male,KARACHI,invalid_date,Home & Kitchen,16,725.24,0
+CUST_1021,62.0,Male,Lahore,2025-04-11,Home & Kitchen,1,7655.96,0
+CUST_1022,48.0,Male,Lahore,2025-04-16,Electronics,9,24918.65,0
+CUST_1023,25.0,Male,Rawalpindi,2025-04-21,Sports,6,31289.34,1
+CUST_1024,41.0,Male,Faisalabad,2025-04-26,Electronics,16,29512.28,0
+CUST_1025,22.0,Male,Karachi,2025-05-01,Home & Kitchen,3,10479.98,0
+CUST_1026,-5.0,Female,KARACHI,2025-05-06,Clothing,20,32191.98,1
+CUST_1027,48.0,Male,KARACHI,2025-05-11,Books,4,11057.58,0
+CUST_1028,,Male,Islamabad,2025-05-16,Home & Kitchen,19,,0
+CUST_1029,22.0,Female,Rawalpindi,2025-05-21,Electronics,3,33718.87,0
+CUST_1030,130.0,Male,Faisalabad,2025-05-26,Books,19,29408.66,0
+CUST_1031,130.0,Female,Rawalpindi,2025-05-31,Electronics,20,38290.44,0
+CUST_1032,-5.0,Male, islamabad ,2025-06-05,Electronics,7,29763.77,1
+CUST_1033,29.0,nan,Faisalabad,2025-06-10,Clothing,20,25789.73,1
+CUST_1034,55.0,Female,KARACHI,2025-06-15,Books,9,4668.53,1
+CUST_1035,34.0,Male,KARACHI,2025-06-20,Books,1,16863.35,1
+CUST_1036,,Male,Faisalabad,2025-06-25,Clothing,8,12301.51,0
+CUST_1037,29.0,Female,KARACHI,2025-06-30,Home & Kitchen,7,11357.54,0
+CUST_1038,41.0,Female,Karachi,2025-07-05,Electronics,18,43798.97,1
+CUST_1039,29.0,Female,Faisalabad,2025-07-10,Sports,8,17992.85,0
+CUST_1040,55.0,Female,Rawalpindi,2025-07-15,Electronics,1,40196.07,0
+CUST_1041,41.0,Male,Faisalabad,2025-07-20,Electronics,11,28585.67,1
+CUST_1042,,Male,KARACHI,2025-07-25,Home & Kitchen,18,35869.1,1
+CUST_1043,55.0,Male,Karachi,2025-07-30,Electronics,23,22867.35,0
+CUST_1044,25.0,Female,Karachi,2025-08-04,Clothing,10,26172.22,0
+CUST_1045,34.0,Female, islamabad ,2025-08-09,Clothing,3,22417.04,0
+CUST_1046,,Male,Rawalpindi,2025-08-14,Books,7,9188.31,0
+CUST_1047,25.0,Male,Lahore,2025-08-19,Sports,16,32649.12,0
+CUST_1048,-5.0,Male,Lahore,2025-08-24,Electronics,16,12994.37,0
+CUST_1049,,Male,Faisalabad,2025-08-29,Electronics,20,1582.06,0
+CUST_1050,-5.0,Female, islamabad ,2025-09-03,Home & Kitchen,17,29223.52,0
+CUST_1003,130.0,Male,Karachi,2025-01-11,Books,12,40426.1,1
+CUST_1011,130.0,Female,Faisalabad,2025-02-20,Electronics,6,35204.46,1
