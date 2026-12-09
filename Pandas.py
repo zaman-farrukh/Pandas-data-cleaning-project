@@ -57,8 +57,11 @@ clean_df['age'] = clean_df['age'].astype(int)
 clean_df['num_purchases'] = clean_df['num_purchases'].astype(int)
 clean_df['churned'] = clean_df['churned'].astype(int)
 
-
-
+# STEP 3 => Feature Engineering & validation
+# Final data shape
+print(f"Clean data shape: {clean_df.shape}")
+print(f"Remaning missing values: {clean_df.isnull().sum()}")
+print(clean_df.head())
 
 
 
